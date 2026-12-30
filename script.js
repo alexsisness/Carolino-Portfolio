@@ -23,7 +23,7 @@ readMoreBtn.addEventListener('click', (e) => {
     readMoreBtn.textContent = isOpen ? 'Read Less' : 'Read More';
 });
 
-const words = ['Video Editor', 'Digital Artist'];
+const words = ['Video Editor', 'AI Video Producer'];
 const typingEl = document.querySelector('.typing');
 let wordIndex = 0;
 let charIndex = 0;
